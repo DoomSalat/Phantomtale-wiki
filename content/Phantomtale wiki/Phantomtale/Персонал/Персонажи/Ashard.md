@@ -494,6 +494,8 @@ Sakuratale Sans преследовал субъекта из-за событий
 ![[Void portal ashard.jpg]]
 ![[Old Story.jpg]]
 
+![[Ashard и Fireplace — воздушный заход с топором.png]]
+
 ## См. также
 
 - [[Разведывательный корпус]]
